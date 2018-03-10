@@ -80,6 +80,8 @@ $ go generate
 
 > Currently, a model struct cannot have columns in its embedded structs.
 
+> See [Query Builder Generation](https://github.com/ryym/goq/wiki/Query-Builder-Generation) for more details.
+
 The above command will create `goq.go` file in the current directory. This source file contains definitions of some table helpers like `Countries` or `Cities`. Using them, now you can write a query more easily.
 
 ```go
