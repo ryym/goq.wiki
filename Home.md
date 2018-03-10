@@ -1,1 +1,1 @@
-Welcome to the goq wiki!
+Welcome to the Goq wiki!
