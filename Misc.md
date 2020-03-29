@@ -20,11 +20,11 @@ But it is better to define join columns in one place rather than writing them ea
 // same package as your generated builder file (goq.go).
 package repo
 
-import "github.com/ryym/goq/goql"
+import "github.com/ryym/goq"
 
 // Extend your table helper.
-func (ctr *Countries) Cities(cities *Cities) *goql.JoinDef {
-	return goql.Join(ctr).On(ctr.ID.Eq(cities.CountryID))
+func (ctr *Countries) Cities(cities *Cities) *goq.JoinDef {
+	return goq.Join(ctr).On(ctr.ID.Eq(cities.CountryID))
 }
 ```
 
