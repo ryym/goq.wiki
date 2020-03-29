@@ -42,9 +42,9 @@ Once you run `go generate`, Goq will generate `goq.go` file which contains a cus
 // ...
 
 type Countries struct {
-	goql.Table
-	*cllct.ModelCollectorMaker
-	ID   *goql.Column
+	goq.Table
+	*goq.ModelCollectorMaker
+	ID   *goq.Column
 	Name *goql.Column
 }
 
